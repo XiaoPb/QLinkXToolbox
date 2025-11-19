@@ -1,0 +1,10 @@
+#ifndef QLINKXTOOLBOX_FRONTEND_H
+#define QLINKXTOOLBOX_FRONTEND_H
+
+#ifdef QLINKXTOOLBOX_FRONTEND_LIB
+#define QLINKXTOOLBOX_FRONTEND_EXPORT __declspec(dllexport)
+#else
+#define QLINKXTOOLBOX_FRONTEND_EXPORT __declspec(dllimport)
+#endif
+
+#endif

@@ -1,0 +1,33 @@
+@PACKAGE_INIT@
+
+include(CMakeFindDependencyMacro)
+
+# 查找Qt6依赖
+find_dependency(Qt6 REQUIRED COMPONENTS Core Quick SerialPort Bluetooth Charts)
+
+# 设置版本兼容性
+set(QLinkXToolbox_VERSION @QLinkXToolbox_VERSION@)
+
+# 尝试包含目标文件（如果存在）
+if(EXISTS "${CMAKE_CURRENT_LIST_DIR}/QLinkXToolboxSharedTargets.cmake")
+    include("${CMAKE_CURRENT_LIST_DIR}/QLinkXToolboxSharedTargets.cmake")
+endif()
+
+if(EXISTS "${CMAKE_CURRENT_LIST_DIR}/QLinkXToolboxBackendTargets.cmake")
+    include("${CMAKE_CURRENT_LIST_DIR}/QLinkXToolboxBackendTargets.cmake")
+endif()
+
+# 检查目标是否已导入
+if(NOT TARGET QLinkXToolbox::QLinkXToolboxShared)
+    message(WARNING "QLinkXToolboxShared target not found - may need to build shared library first")
+endif()
+
+if(NOT TARGET QLinkXToolbox::QLinkXToolboxBackend)
+    message(WARNING "QLinkXToolboxBackend target not found - may need to build backend library first")
+endif()
+
+# 打印配置信息
+message(STATUS "QLinkX Toolbox ${QLinkXToolbox_VERSION} configured successfully")
+message(STATUS "  Available components: Shared, Backend")
+message(STATUS "  Include directories: ${CMAKE_CURRENT_LIST_DIR}/../include")
+message(STATUS "  Library directories: ${CMAKE_CURRENT_LIST_DIR}")

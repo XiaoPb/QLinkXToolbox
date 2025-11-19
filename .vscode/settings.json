@@ -1,0 +1,42 @@
+{
+    "cmake.configureSettings": {
+        "Qt6_DIR": "D:/Qt/6.9.3/msvc2022_64/lib/cmake/Qt6",
+        "CMAKE_PREFIX_PATH": "D:/Qt/6.9.3/msvc2022_64"
+    },
+    "cmake.buildDirectory": "${workspaceFolder}/build",
+    "cmake.configureOnOpen": true,
+    
+    // C/C++ 配置 - 智能提示和代码补全
+    "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+    "C_Cpp.default.compileCommands": "${workspaceFolder}/build/compile_commands.json",
+    "C_Cpp.default.includePath": [
+        "${workspaceFolder}/**",
+        "D:/Qt/6.9.3/msvc2022_64/include/**",
+        "D:/Qt/6.9.3/msvc2022_64/lib/cmake/Qt6/**"
+    ],
+    "C_Cpp.default.defines": [
+        "QT_CORE_LIB",
+        "QT_GUI_LIB",
+        "QT_WIDGETS_LIB",
+        "UNICODE",
+        "_UNICODE"
+    ],
+    "C_Cpp.default.cStandard": "c17",
+    "C_Cpp.default.cppStandard": "c++17",
+    "C_Cpp.intelliSenseEngine": "default",
+    "C_Cpp.autocomplete": "default",
+    "C_Cpp.errorSquiggles": "enabled",
+    "C_Cpp.dimInactiveRegions": false,
+    
+    
+    // 编辑器设置
+    "editor.quickSuggestions": {
+        "strings": true
+    },
+    "editor.suggest.snippetsPreventQuickSuggestions": false,
+    "editor.acceptSuggestionOnCommitCharacter": true,
+    "editor.acceptSuggestionOnEnter": "on",
+    "editor.suggestSelection": "recentlyUsed",
+    "editor.wordBasedSuggestions": "allDocuments",
+    
+}

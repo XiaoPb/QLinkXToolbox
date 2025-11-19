@@ -1,0 +1,43 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+    <qresource prefix="/qlink">
+        <!-- 应用程序图标 -->
+        <file>resources/images/icons/qlink_app_icon.png</file>
+        
+        <!-- 连接状态图标 -->
+        <file>resources/images/icons/serial_connected.png</file>
+        <file>resources/images/icons/serial_disconnected.png</file>
+        <file>resources/images/icons/bluetooth_connected.png</file>
+        <file>resources/images/icons/bluetooth_disconnected.png</file>
+        
+        <!-- UI元素图片 -->
+        <file>resources/images/ui/background.png</file>
+        <file>resources/images/ui/header_bg.png</file>
+        <file>resources/images/ui/button_normal.png</file>
+        <file>resources/images/ui/button_hover.png</file>
+        <file>resources/images/ui/button_pressed.png</file>
+        
+        <!-- 字体 -->
+        <file>resources/fonts/QLinkRobotoRegular.ttf</file>
+        <file>resources/fonts/QLinkRobotoBold.ttf</file>
+        <file>resources/fonts/QLinkIconFont.ttf</file>
+        
+        <!-- 样式 -->
+        <file>resources/styles/QLinkDefaultStyle.qml</file>
+        <file>resources/styles/QLinkButtonStyle.qml</file>
+        <file>resources/styles/QLinkChartStyle.qml</file>
+        
+        <!-- QML文件 -->
+        <file alias="main.qml">frontend/qml/main.qml</file>
+        <file alias="components/QLinkCommunicationPanel.qml">frontend/qml/components/QLinkCommunicationPanel.qml</file>
+        <file alias="components/QLinkDataChart.qml">frontend/qml/components/QLinkDataChart.qml</file>
+        <file alias="components/QLinkDeviceList.qml">frontend/qml/components/QLinkDeviceList.qml</file>
+        <file alias="components/QLinkStatusDisplay.qml">frontend/qml/components/QLinkStatusDisplay.qml</file>
+        <file alias="components/QLinkRealTimeChart.qml">frontend/qml/components/QLinkRealTimeChart.qml</file>
+        <file alias="pages/QLinkDashboardPage.qml">frontend/qml/pages/QLinkDashboardPage.qml</file>
+        <file alias="pages/QLinkSerialPage.qml">frontend/qml/pages/QLinkSerialPage.qml</file>
+        <file alias="pages/QLinkBluetoothPage.qml">frontend/qml/pages/QLinkBluetoothPage.qml</file>
+        <file alias="pages/QLinkDataPage.qml">frontend/qml/pages/QLinkDataPage.qml</file>
+        <file alias="pages/QLinkSettingsPage.qml">frontend/qml/pages/QLinkSettingsPage.qml</file>
+    </qresource>
+</RCC>

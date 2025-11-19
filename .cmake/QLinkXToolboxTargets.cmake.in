@@ -1,0 +1,32 @@
+# QLinkXToolboxTargets.cmake - 主包目标导出文件
+#
+# 这个文件包含QLinkXToolbox包的所有目标定义
+
+# 包含子库的目标文件
+if(NOT TARGET QLinkXToolbox::QLinkXToolboxShared)
+    include("${CMAKE_CURRENT_LIST_DIR}/QLinkXToolboxSharedTargets.cmake")
+endif()
+
+if(NOT TARGET QLinkXToolbox::QLinkXToolboxBackend)
+    include("${CMAKE_CURRENT_LIST_DIR}/QLinkXToolboxBackendTargets.cmake")
+endif()
+
+# 定义包级别名目标
+add_library(QLinkXToolbox::Shared ALIAS QLinkXToolbox::QLinkXToolboxShared)
+add_library(QLinkXToolbox::Backend ALIAS QLinkXToolbox::QLinkXToolboxBackend)
+
+# 设置包级包含目录
+set(QLinkXToolbox_INCLUDE_DIRS
+    ${CMAKE_CURRENT_LIST_DIR}/../include
+)
+
+# 设置包级库文件
+set(QLinkXToolbox_LIBRARIES
+    QLinkXToolbox::Shared
+    QLinkXToolbox::Backend
+)
+
+# 打印目标信息
+message(STATUS "QLinkXToolbox targets imported successfully")
+message(STATUS "  Available targets: QLinkXToolbox::Shared, QLinkXToolbox::Backend")
+message(STATUS "  Include directories: ${QLinkXToolbox_INCLUDE_DIRS}")
